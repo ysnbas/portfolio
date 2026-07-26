@@ -4,45 +4,48 @@ import { Marquee } from "./_components/marquee";
 
 const SKILLS = {
   Languages: ["JavaScript", "TypeScript"],
-  Frontend: [
-    "React",
-    "Next.js",
-    "React Native",
-    "Expo",
-    "Redux",
-    "Tailwind CSS",
-    "Sass",
-  ],
+  Frontend: ["React", "Next.js", "Redux", "Tailwind CSS", "Sass", "React Native"],
   Architecture: [
-    "Backend-for-Frontend",
-    "Modular Architecture",
-    "State Management",
     "Monorepo",
+    "Modular Architecture",
+    "Backend-for-Frontend",
+    "State Management",
+    "Micro-frontends",
   ],
-  "Backend / Data": ["Node.js", "NoSQL", "Firebase"],
-  Tools: ["Git", "CI/CD", "REST APIs"],
+  Performance: [
+    "Code Splitting",
+    "Lazy Loading",
+    "Bundle Optimization",
+    "SSR / SSG",
+  ],
+  "Auth & Realtime": ["Microsoft Entra ID", "OAuth 2.0 + PKCE", "Ably"],
+  "Backend / Data": ["Node.js", "Prisma", "Firebase", "NoSQL", "REST APIs"],
+  Tools: ["Git", "CI/CD"],
 };
 
 const PROFESSIONAL_PROJECTS = [
   {
-    name: "app.cyvia.io",
+    name: "Cyvia / HybridCore",
     period: "2025 — Present",
-    role: "Frontend Developer",
+    role: "Senior Frontend Developer",
     points: [
-      "Implemented multi-language (localization) system across the platform",
-      "Integrated real-time communication with Ably, improving live data interaction",
-      "Optimized UI responsiveness and system feedback loops",
+      "Drive frontend architecture across the platform, owning structure, standards and code quality for the web product",
+      "Architected the codebase as a monorepo, maximizing code sharing across web and mobile and reducing duplicated logic",
+      "Implemented enterprise SSO with Microsoft Entra ID (OAuth 2.0 + PKCE), enabling single-tenant access control",
+      "Built a platform-wide localization (multi-language) system, expanding the product's addressable user base",
+      "Integrated real-time communication with Ably and optimized UI responsiveness for a smoother experience",
+      "Mentored developers on architecture decisions, performance and review standards",
     ],
   },
   {
     name: "letgo.com",
     period: "2024 — 2025",
-    role: "Frontend Developer",
+    role: "Mid Frontend Developer",
     points: [
-      "Contributed to Pay & Ship system integration, improving transaction reliability",
-      "Developed installment payment flow UI, enhancing purchase flexibility",
-      "Built and maintained internal back-office tools",
-      "Worked on high-traffic, production-scale e-commerce systems",
+      "Led frontend integration of the Pay & Ship system on a high-traffic marketplace, improving transaction reliability",
+      "Developed the installment payment flow UI, giving buyers more flexible checkout options",
+      "Architected and maintained internal back-office tools used daily by operations teams",
+      "Operated within production-scale, high-traffic e-commerce systems with strict reliability requirements",
     ],
   },
   {
@@ -50,52 +53,44 @@ const PROFESSIONAL_PROJECTS = [
     period: "2021 — 2024",
     role: "Frontend Developer",
     points: [
-      "Played a key role in Next.js migration, improving maintainability and performance",
-      "Contributed to full platform redesign, enhancing usability and UI consistency",
-      "Optimized frontend performance, leading to faster page load times",
-      "Helped resolve security vulnerabilities identified in pentests",
-      "Implemented multi-language support using Google Translate integration",
+      "Played a key role in migrating the platform to Next.js, improving maintainability and runtime performance",
+      "Contributed to a full platform redesign, enhancing usability and UI consistency across the product",
+      "Optimized frontend performance, leading to measurably faster page load times",
+      "Helped resolve security vulnerabilities surfaced during penetration tests",
+      "Implemented multi-language support via Google Translate integration",
     ],
   },
 ];
 
 const PERSONAL_PROJECTS = [
   {
-    name: "Bultemizlet",
-    stack: "React Native",
-    points: [
-      "Real-time notification system",
-      "Node.js + Prisma backend integration",
-      "Dynamic UI flows for service-provider matching",
-      "Scalable state and API interaction structure",
-    ],
-  },
-  {
     name: "Takpark",
-    stack: "React Native",
+    stack: "React Native · Published",
     points: [
+      "Published cross-platform app on the App Store & Google Play",
       "Real-time matching system using Firebase",
       "WebRTC-based voice communication",
       "Google Maps API location matching (5 km radius)",
     ],
   },
   {
-    name: "TatilRotam",
-    stack: "React Native",
+    name: "Bultemizlet",
+    stack: "React Native · Node.js",
     points: [
-      "Guided travel route exploration mobile app",
-      "User-friendly navigation and interaction flow",
+      "Real-time notification system",
+      "Node.js + Prisma backend integration",
+      "Dynamic UI flows and scalable state / API interaction structure",
     ],
   },
 ];
 
 const EXPERIENCE_POINTS = [
   "Developed and maintained production-grade frontend applications using the React ecosystem",
-  "Designed scalable and modular architectures to improve code maintainability and team efficiency",
-  "Implemented Redux and Context-based state management for complex user flows",
+  "Designed scalable, modular and monorepo architectures to improve maintainability and code sharing across web and mobile",
+  "Implemented enterprise SSO and authentication flows with Microsoft Entra ID (OAuth 2.0 + PKCE)",
   "Integrated frontend with backend services using REST APIs and BFF architecture",
   "Applied CI/CD pipelines and SDLC best practices to ensure reliable deployments",
-  "Participated in code reviews, sprint planning, and technical decision-making",
+  "Mentored developers and drove code reviews, sprint planning and technical decision-making",
   "Identified performance bottlenecks and improved application responsiveness",
   "Worked independently while collaborating with cross-functional teams",
 ];
@@ -129,7 +124,7 @@ export default function Home() {
               Available
             </span>
             <a
-              href="/yasin-bas-cv.pdf"
+              href="/Yasin_Bas_CV_Frontend.pdf"
               download="Yasin-Bas-CV.pdf"
               className="group inline-flex items-center gap-2 rounded-full border border-[var(--color-line)] bg-[var(--color-bg-elevated)] px-4 py-1.5 text-xs font-medium hover:bg-[var(--color-accent)] hover:text-[var(--color-bg)] hover:border-[var(--color-accent)] transition-colors"
             >
@@ -158,7 +153,7 @@ export default function Home() {
         <section className="relative mx-auto max-w-7xl px-6 sm:px-10 pt-32 pb-20 md:pt-40 md:pb-32">
           <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.25em] text-[var(--color-fg-muted)] mb-10">
             <span className="h-px w-8 bg-[var(--color-accent)]" />
-            Frontend Developer · Istanbul, TR
+            Senior Frontend Developer · Istanbul, TR
           </div>
 
           <h1 className="font-semibold tracking-[-0.04em] leading-[0.85] text-[clamp(3.5rem,13vw,12rem)]">
@@ -175,14 +170,15 @@ export default function Home() {
 
           <div className="mt-16 grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16">
             <p className="md:col-span-7 text-pretty text-lg md:text-xl leading-relaxed text-[var(--color-fg)]/90">
-              Frontend Developer with{" "}
+              Senior Frontend Developer with{" "}
               <span className="text-[var(--color-accent)] font-medium">
                 4+ years
               </span>{" "}
-              of experience building scalable, high-performance web and mobile
-              applications using React, Next.js and React Native. Focused on
-              maintainable architectures, performance optimization and the
-              boundary between humans and well-crafted interfaces.
+              of experience building scalable, high-performance web
+              applications using React and Next.js. Currently driving frontend
+              architecture, monorepo structure and enterprise authentication —
+              focused on maintainable systems and the boundary between humans
+              and well-crafted interfaces.
             </p>
             <dl className="md:col-span-5 md:col-start-9 grid grid-cols-2 gap-y-8 self-end font-mono text-xs uppercase tracking-[0.18em]">
               <div>
@@ -226,13 +222,16 @@ export default function Home() {
             <div className="md:col-span-7 space-y-6 text-[var(--color-fg)]/80 text-lg leading-relaxed text-pretty">
               <p>
                 Experienced in designing maintainable frontend architectures,
-                optimizing performance and integrating complex backend systems
-                through REST APIs and BFF patterns.
+                monorepos and micro-frontends, optimizing performance and
+                integrating complex backend systems through REST APIs and BFF
+                patterns.
               </p>
               <p>
                 Strong focus on clean code, user experience and system
-                scalability. Actively leverage AI tools to accelerate
-                development, improve code quality and enhance productivity.
+                scalability, with hands-on work on enterprise SSO and real-time
+                systems. Actively mentor developers and leverage AI tools to
+                accelerate development, improve code quality and raise
+                team-wide engineering standards.
               </p>
             </div>
           </div>
@@ -277,7 +276,7 @@ export default function Home() {
                   2021 — 2026
                 </p>
                 <h3 className="mt-3 text-2xl md:text-3xl font-semibold tracking-[-0.02em]">
-                  Frontend Developer
+                  Senior Frontend Developer
                 </h3>
                 <p className="mt-3 text-[var(--color-fg-muted)] text-sm">
                   Multiple production teams across SaaS, security and
@@ -321,7 +320,7 @@ export default function Home() {
         <section className="border-t border-[var(--color-line)]">
           <div className="mx-auto max-w-7xl px-6 sm:px-10 py-24 md:py-32 reveal">
             <SectionHeader number="05" label="Personal projects" />
-            <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-px bg-[var(--color-line)] border border-[var(--color-line)]">
+            <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-px bg-[var(--color-line)] border border-[var(--color-line)]">
               {PERSONAL_PROJECTS.map((project) => (
                 <article
                   key={project.name}

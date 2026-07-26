@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Yasin Baş — Frontend Developer";
+export const alt = "Yasin Baş — Senior Frontend Developer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -32,7 +32,7 @@ export default async function OpengraphImage() {
           }}
         >
           <div style={{ width: 48, height: 2, background: "#d4ff3a" }} />
-          Frontend Developer · Istanbul, TR
+          Senior Frontend Developer · Istanbul, TR
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
@@ -65,8 +65,8 @@ export default async function OpengraphImage() {
               lineHeight: 1.3,
             }}
           >
-            4+ years building scalable web & mobile apps with React, Next.js
-            and React Native.
+            4+ years building scalable web apps with React & Next.js — monorepo
+            architecture, BFF patterns and enterprise auth.
           </div>
         </div>
 
@@ -83,7 +83,7 @@ export default async function OpengraphImage() {
             paddingTop: 28,
           }}
         >
-          <span>React · Next.js · TypeScript · React Native</span>
+          <span>React · Next.js · TypeScript · Monorepo</span>
           <div
             style={{
               display: "flex",

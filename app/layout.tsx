@@ -22,23 +22,24 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Yasin Baş — Frontend Developer",
+  title: "Yasin Baş — Senior Frontend Developer",
   description:
-    "Frontend Developer with 4+ years of experience building scalable, high-performance web and mobile applications with React, Next.js and React Native.",
+    "Senior Frontend Developer with 4+ years of experience building scalable, high-performance web applications with React and Next.js, focused on monorepo architecture, BFF patterns and enterprise authentication.",
   authors: [{ name: "Yasin Baş" }],
   keywords: [
     "Yasin Baş",
+    "Senior Frontend Developer",
     "Frontend Developer",
     "React",
     "Next.js",
-    "React Native",
     "TypeScript",
+    "Monorepo",
     "Istanbul",
   ],
   openGraph: {
-    title: "Yasin Baş — Frontend Developer",
+    title: "Yasin Baş — Senior Frontend Developer",
     description:
-      "4+ years building scalable web & mobile apps with React, Next.js and React Native.",
+      "4+ years building scalable web apps with React & Next.js — monorepo architecture, BFF patterns and enterprise auth.",
     type: "profile",
     locale: "en_US",
     url: "/",
@@ -46,9 +47,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yasin Baş — Frontend Developer",
+    title: "Yasin Baş — Senior Frontend Developer",
     description:
-      "4+ years building scalable web & mobile apps with React, Next.js and React Native.",
+      "4+ years building scalable web apps with React & Next.js — monorepo architecture, BFF patterns and enterprise auth.",
   },
   robots: { index: true, follow: true },
 };
